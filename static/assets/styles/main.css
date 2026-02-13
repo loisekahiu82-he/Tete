@@ -1,0 +1,240 @@
+h2{
+    font-family: "Noto Music", emoji;
+    padding: 10px;
+    font-size: 42px;
+    color: deeppink;
+    background-color: darkturquoise;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid white;
+}
+.navbar{
+    background-color: deepskyblue;
+    padding: 15px 30px;
+    width: 100%;
+}
+.nav-container{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 90%;
+}
+.logo{
+    color: white;
+    font-size: 26px;
+    font-weight: bold;
+}
+ h3 {
+            color: dodgerblue;
+            font-size: 32px;
+            text-align: center;
+            text-decoration: underline;
+        }
+.nav-menu{
+    display: flex;
+    list-style: none;
+    gap: 40px;
+       }
+.nav-link{
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+.navmenu .dropdown ul {
+    position: static;
+    display: none;
+    z-index: 99;
+    padding: 10px 0;
+    margin: 10px 20px;
+    background-color: mediumpurple;
+    transition: all 0.5s ease-in-out;
+  }
+
+  .navmenu .dropdown ul ul {
+    background-color: rgba(33, 37, 41, 0.1);
+  }
+
+  .navmenu .dropdown>.dropdown-active {
+    display: block;
+    background-color: rgba(33, 37, 41, 0.03);
+  }
+.signup-btn{
+    background-color: blueviolet;
+    color: black;
+    padding: 10px 20px;
+    border-radius: 20px;
+    border: none;
+}
+.signup-btn:hover{
+    background-color: magenta;
+    color: lime;
+}
+.nav-link:hover{
+    color: deeppink;
+    background-color: black;
+    padding: 10px;
+    border-radius: 20px;
+}
+:root {
+    --primary: #6c5ce7;
+    --primary-hover: #a29bfe;
+    --bg-color: #f0f2f5;
+    --glass: rgba(255, 255, 255, 0.95);
+    --text-main: #2d3436;
+    --text-muted: #636e72;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(45deg, #6c5ce7, #00cec9);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+ form{
+            background-color: darkgrey;
+            color: dodgerblue;
+            padding: 20px;
+            width: 1000px;
+            border-radius: 15px;
+        }
+        label{
+            color: dodgerblue;
+            text-align: center;
+            margin-bottom: 20px;
+            border-radius: 20px;
+        }
+        input{
+            background-color: lime;
+            color: black;
+        }
+        button{
+            background-color: magenta;
+            color: wheat;
+            padding: 20px;
+            font-size: 30px;
+        }
+        button-hover{
+            color: chartreuse;
+            padding: 10px;
+        }
+.form-container {
+    background: var(--glass);
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+    width: 100%;
+    max-width: 500px;
+    backdrop-filter: blur(10px);
+}
+.subtitle {
+    margin-bottom: 30px;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.input-group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.row {
+    display: flex;
+    gap: 20px;
+}
+
+.row .input-group {
+    flex: 1;
+}
+
+label {
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--text-main);
+    font-size: 0.85rem;
+}
+
+input, select, textarea {
+    padding: 12px 15px;
+    border: 2px solid #dfe6e9;
+    border-radius: 10px;
+    font-size: 1rem;
+    outline: none;
+    transition: border-color 0.3s ease;
+}
+
+input:focus, select:focus, textarea:focus {
+    border-color: var(--primary);
+}
+
+textarea {
+    resize: none;
+}
+
+.submit-btn {
+    width: 100%;
+    padding: 15px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.submit-btn:hover {
+    background: var(--primary-hover);
+    transform: translateY(-2px);
+}
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    padding: 40px;
+}
+
+.container {
+    width: 100%;
+    max-width: 900px;
+    background: white;
+    padding: 20px;
+    border-radius: 12px;
+}
+p {
+    color: black;
+    font-size: 24px;
+    padding: 10px;
+}
+.attendance-table{
+    width:100%;
+    background-color: dodgerblue;
+    color: white;
+    border-collapse: collapse;
+}
+.attendance-table th,td{
+    border:1px solid black;
+    padding: 25px;
+    text-align: left;
+}
+.attendance-table th{
+    background-color: black;
+    color: lightblue;
+    text-align: center;
+    font-size: 30px;
+}
+iframe{
+          width:1000px;
+          padding: 10px;
+          border-radius: 20px;
+          background-size: cover;
+          background-position: center;
+  }
