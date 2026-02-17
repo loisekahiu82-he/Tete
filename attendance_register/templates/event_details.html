@@ -1,11 +1,9 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <title>Event_details</title>
-    <link rel="stylesheet" href="../../static/assets/styles/main.css">
-</head>
-<body>
+{% extends 'base.html' %}
+{% block title %}
+   Event Details
+{% endblock %}
+
+{% block content %}
 <div class="form-container">
         <form class="attendance-form">
             <h2>Attendance Submission</h2>
@@ -40,5 +38,4 @@
             <button type="submit" class="submit-btn">Submit </button>
         </form>
     </div>
-</body>
-</html>
+{% endblock %}
